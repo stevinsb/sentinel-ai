@@ -1,0 +1,8 @@
+INFO: Server started on port 8000
+INFO: Database connected
+ERROR: Database connection timeout after 30s
+INFO: Retrying connection...
+ERROR: Database connection timeout after 30s
+WARN: Memory pressure detected
+ERROR: Failed to acquire DB connection
+INFO: Health check OK
